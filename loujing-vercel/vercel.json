@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/.netlify/functions/poi", "destination": "/api/poi" },
+    { "source": "/.netlify/functions/geocode", "destination": "/api/geocode" }
+  ]
+}
